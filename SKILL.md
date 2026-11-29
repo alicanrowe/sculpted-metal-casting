@@ -74,6 +74,7 @@ Each of these is a shortcut that ends in a broken result. If you catch yourself 
 |---|---|
 | "Wall thickness looks OK" | Run the casting check; thin walls and trapped volumes fail. |
 | "The stone/chain only touches a little" | Run the clipping check; metal through stone, glass or cord is a fail. |
+| "Screws and cable are small, leave them out of the clip check" | Every part is in the check. A skipped M4 screw sat inside a strip tab for days (29 Nov 2026); see `references/buildable.md` rule 5. |
 | "This set looks varied enough" | Run the sameness check against earlier collections and siblings. |
 | "The render is clean, the light tent is fine" | Hold the hero next to a photo of real cast, oxidised sterling and run the check in `references/render-fidelity.md`. Uniform mirror silver, no cast shadow and 24 samples read as CG. |
 | "The environment is lit, you can see everything" | Even light is the flat v10 look. One aimed key with a pool that falls off, the lamp light-linked off the water, and the grade on every frame (`references/environments.md`). |

@@ -96,6 +96,11 @@ Run before every render of a piece built from many parts (each add() of a primit
    collar for the prongs, and its upturned tips must reach past the widest part that hangs above them.
 5. **No clipping, ever (client rule: "always run a clipping check for everything").** Run it on every piece before
    every render, whether or not the piece changed. Nothing may pass visibly into anything else:
+   - **Nothing is exempt from the check, fasteners least of all (29 Nov 2026).** A side table shipped with an M4 screw
+     sitting inside a strip's tab (74 mm3) because its builder added every screw with `check=False`, so the check passed
+     with the clash in it. Screws, pins, rods, cable and bought hardware go through the same pairwise check as the cut
+     parts. If a part truly can't be checked (a loose-laid cord drawn as open tubes), make it a real watertight body
+     first. After any change to a check's skip list, prove the check still bites: put a known clash back and see it FAIL.
    - Soft parts (leather, cut edges, thread, cord) never pass into another part beyond leather compression (0.006 in;
      thread 0.0015 in). Lay a stitch ON the surface: sample each leg round the cord's surface (cord radius plus thread
      radius), never a straight chord through it; the over-leg of an X lifts a thread's width where it crosses; legs that
